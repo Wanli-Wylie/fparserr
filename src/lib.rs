@@ -3,10 +3,4 @@
 //! A Rust parser-combinator replacement for Python fparser,
 //! built on winnow (parser combinators) and miette (diagnostics).
 
-#[cfg(test)]
-mod tests {
-    #[test]
-    fn smoke() {
-        assert!(true);
-    }
-}
+pub mod lexer;

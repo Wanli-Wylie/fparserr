@@ -309,6 +309,7 @@ dependencies = [
  "logos",
  "miette",
  "pyo3",
+ "regex",
  "thiserror",
  "winnow",
 ]
