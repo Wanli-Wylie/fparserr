@@ -1,0 +1,28 @@
+[package]
+name = "fparserr"
+version = "0.1.0"
+edition = "2024"
+description = "High-performance Fortran 2003/2008 parser built with Rust parser combinators"
+license = "BSD-3-Clause"
+
+[dependencies]
+winnow = "0.7"
+miette = { version = "7", features = ["fancy"] }
+lasso = "0.7"
+thiserror = "2"
+
+[dev-dependencies]
+insta = "1"
+criterion = { version = "0.5", features = ["html_reports"] }
+
+[[bench]]
+name = "parse"
+harness = false
+
+[features]
+python = ["dep:pyo3"]
+
+[dependencies.pyo3]
+version = "0.23"
+optional = true
+features = ["extension-module"]
